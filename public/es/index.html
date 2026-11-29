@@ -132,6 +132,9 @@ figcaption.after{background:var(--lime);color:#081004}
 .steps li{counter-increment:s;position:relative;padding:1.3rem 1.3rem 1.3rem 5rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
 .steps li::before{content:counter(s);position:absolute;left:1.3rem;top:1.3rem;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:2px solid var(--lime);color:var(--lime2);font-weight:800}
 
+.team{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:min(920px,100% - 2.5rem);margin-top:clamp(2.5rem,6vw,4rem)}
+.team figure{aspect-ratio:3/4}
+.team figcaption{top:auto;bottom:.75rem;left:.75rem;background:var(--lime);color:#081004;text-transform:none;letter-spacing:0}
 .areas{display:grid;gap:2rem}
 .area h3{margin-bottom:1rem}
 .towns{display:flex;flex-wrap:wrap;gap:.55rem;list-style:none}
@@ -337,6 +340,10 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2rem;color:var(--muted);f
       <li class="reveal"><h3>Estimado gratis</h3><p>Reciba un precio claro para su patio, sin compromiso.</p></li>
       <li class="reveal"><h3>Disfrute su patio</h3><p>Elija el horario y deje el trabajo en manos de Sebas Pros.</p></li>
     </ol>
+  </div>
+  <div class="wrap team">
+    <figure class="reveal"><picture><source type="image/avif" srcset="/img/team-sebastian-480.avif 480w, /img/team-sebastian-800.avif 800w, /img/team-sebastian-1100.avif 1100w" sizes="(min-width: 760px) 460px, 50vw"><source type="image/webp" srcset="/img/team-sebastian-480.webp 480w, /img/team-sebastian-800.webp 800w, /img/team-sebastian-1100.webp 1100w" sizes="(min-width: 760px) 460px, 50vw"><img src="/img/team-sebastian-1100.webp" alt="Sebastian con una sopladora de mochila en un patio cubierto de hojas de otoño" width="1100" height="1467" loading="lazy" decoding="async"></picture><figcaption>Sebastian, fundador</figcaption></figure>
+    <figure class="reveal"><picture><source type="image/avif" srcset="/img/team-friend-480.avif 480w, /img/team-friend-800.avif 800w, /img/team-friend-1100.avif 1100w" sizes="(min-width: 760px) 460px, 50vw"><source type="image/webp" srcset="/img/team-friend-480.webp 480w, /img/team-friend-800.webp 800w, /img/team-friend-1100.webp 1100w" sizes="(min-width: 760px) 460px, 50vw"><img src="/img/team-friend-1100.webp" alt="Un amigo de Sebastian sonriendo con una sopladora de mochila durante una limpieza de hojas" width="1100" height="1467" loading="lazy" decoding="async"></picture></figure>
   </div>
 </section>
 

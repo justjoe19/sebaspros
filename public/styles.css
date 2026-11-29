@@ -95,6 +95,9 @@ figcaption.after{background:var(--lime);color:#081004}
 .steps li{counter-increment:s;position:relative;padding:1.3rem 1.3rem 1.3rem 5rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
 .steps li::before{content:counter(s);position:absolute;left:1.3rem;top:1.3rem;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:2px solid var(--lime);color:var(--lime2);font-weight:800}
 
+.team{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:min(920px,100% - 2.5rem);margin-top:clamp(2.5rem,6vw,4rem)}
+.team figure{aspect-ratio:3/4}
+.team figcaption{top:auto;bottom:.75rem;left:.75rem;background:var(--lime);color:#081004;text-transform:none;letter-spacing:0}
 .areas{display:grid;gap:2rem}
 .area h3{margin-bottom:1rem}
 .towns{display:flex;flex-wrap:wrap;gap:.55rem;list-style:none}

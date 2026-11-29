@@ -297,6 +297,10 @@ def render(lang):
       <li class="reveal"><h3>{t('Enjoy your yard')}</h3><p>{t('Pick a time and let Sebas Pros handle the work.')}</p></li>
     </ol>
   </div>
+  <div class="wrap team">
+    <figure class="reveal">{picture("team-sebastian", t("Sebastian holding a backpack leaf blower in a yard covered with fall leaves"), [480, 800, 1100], "(min-width: 760px) 460px, 50vw", 1100, 1467)}<figcaption>{t("Sebastian, founder")}</figcaption></figure>
+    <figure class="reveal">{picture("team-friend", t("Sebastian's friend smiling with a backpack leaf blower during a leaf cleanup"), [480, 800, 1100], "(min-width: 760px) 460px, 50vw", 1100, 1467)}</figure>
+  </div>
 </section>
 
 <section class="section" id="areas">

@@ -108,6 +108,12 @@ ES = {
     "Enjoy your yard": "Disfrute su patio",
     "Pick a time and let Sebas Pros handle the work.": "Elija el horario y deje el trabajo en manos de Sebas Pros.",
 
+    "Sebastian holding a backpack leaf blower in a yard covered with fall leaves":
+        "Sebastian con una sopladora de mochila en un patio cubierto de hojas de otoño",
+    "Sebastian's friend smiling with a backpack leaf blower during a leaf cleanup":
+        "Un amigo de Sebastian sonriendo con una sopladora de mochila durante una limpieza de hojas",
+    "Sebastian, founder": "Sebastian, fundador",
+
     # areas
     "Service Area": "Área de servicio",
     "Serving the Michiana area": "Servimos toda el área de Michiana",
