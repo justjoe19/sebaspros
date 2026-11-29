@@ -10,7 +10,7 @@ Website by [Michiana.dev](https://michiana.dev). I built this website free of ch
 
 ## Features
 
-- Services, starting prices, before-and-after photos, service area, FAQ and an estimate form
+- Services, starting prices, before-and-after photos, an About section with crew photos, service area, FAQ and an estimate form
 - English (`/`) and Spanish (`/es/`) pages with an EN | ES switcher that keeps the visitor in the same section
 - On phones, a section menu plus call, text and estimate buttons pinned to the bottom of the screen
 - Phone numbers formatted as `574-555-0123` while typing, and a confirmation panel with a "Send another request" link
@@ -83,6 +83,12 @@ npx lighthouse https://sebaspros.com --view
 ```sh
 npx lighthouse https://sebaspros.com --preset=desktop --view
 ```
+
+### Photos
+
+Put full-size originals in the project folder, where `.gitignore` keeps `.jpg`, `.jpeg` and `.mp4` files out of the repository. Save web copies to `public/img/` as AVIF and WebP in each width the page asks for, with names like `team-sebastian-480.avif`, and remove their metadata. For a new photo, add a `picture()` call in `scripts/build.py` with a description, and its Spanish match in `scripts/es.py`.
+
+Get permission before adding a photo or name of anyone. Use first names only.
 
 ### Details that live in more than one place
 
