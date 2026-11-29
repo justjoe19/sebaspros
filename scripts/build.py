@@ -274,11 +274,13 @@ def render(lang):
       <figure class="reveal">{picture("leaves", t("Lawn covered in yellow fall leaves before cleanup"), P, "(min-width: 760px) 560px, 100vw", 1200, 900)}<figcaption>{t('Before')}</figcaption></figure>
       <figure class="reveal">{picture("clean", t("The same lot with the leaves cleared and the grass cut"), P, "(min-width: 760px) 560px, 100vw", 1200, 900)}<figcaption class="after">{t('After')}</figcaption></figure>
     </div>
+    <div class="compare">
+      <figure class="reveal">{picture("leaves-house", t("Backyard beside a brick house with oak leaves across the lawn"), P, "(min-width: 760px) 560px, 100vw", 1200, 900)}<figcaption>{t('Before')}</figcaption></figure>
+      <figure class="reveal">{picture("clean-house", t("The same backyard with the oak leaves cleared away"), P, "(min-width: 760px) 560px, 100vw", 1200, 900)}<figcaption class="after">{t('After')}</figcaption></figure>
+    </div>
     <div class="gallery">
-      <figure class="reveal tall">{picture("tree", t("Trimmed lawn beneath a large shade tree"), [480, 800], "(min-width: 760px) 380px, 50vw", 800, 1067)}</figure>
-      <figure class="reveal">{picture("front", t("Wide mowed lot facing a neighborhood street"), P, "(min-width: 760px) 380px, 50vw", 1200, 900)}</figure>
-      <figure class="reveal">{picture("yard", t("Mowed side yard with a red maple in the distance"), P, "(min-width: 760px) 380px, 50vw", 1200, 900)}</figure>
-      <figure class="reveal wide">{picture("covered", t("Large yard blanketed in leaves and ready for a fall cleanup"), P, "(min-width: 760px) 760px, 100vw", 1200, 900)}</figure>
+      <figure class="reveal">{picture("tree", t("Trimmed lawn beneath a large shade tree"), [480, 800], "(min-width: 760px) 410px, 100vw", 800, 1067)}</figure>
+      <figure class="reveal">{picture("blowers", t("Two backpack leaf blowers and a gas can on a leaf-covered lawn"), P, "(min-width: 760px) 720px, 100vw", 1200, 900)}</figure>
     </div>
   </div>
 </section>

@@ -86,12 +86,12 @@ ES = {
     "From buried in leaves to clean green": "De cubierto de hojas a verde y limpio",
     "Lawn covered in yellow fall leaves before cleanup": "Césped cubierto de hojas amarillas antes de la limpieza",
     "The same lot with the leaves cleared and the grass cut": "El mismo terreno sin hojas y con el césped cortado",
+    "Backyard beside a brick house with oak leaves across the lawn": "Patio trasero junto a una casa de ladrillo con hojas de roble sobre el césped",
+    "The same backyard with the oak leaves cleared away": "El mismo patio trasero ya sin las hojas de roble",
+    "Two backpack leaf blowers and a gas can on a leaf-covered lawn": "Dos sopladoras de mochila y un bidón de gasolina sobre un césped cubierto de hojas",
     "Before": "Antes",
     "After": "Después",
     "Trimmed lawn beneath a large shade tree": "Césped recortado bajo un árbol grande",
-    "Wide mowed lot facing a neighborhood street": "Terreno amplio recién cortado frente a una calle del vecindario",
-    "Mowed side yard with a red maple in the distance": "Patio lateral cortado con un arce rojo al fondo",
-    "Large yard blanketed in leaves and ready for a fall cleanup": "Patio grande lleno de hojas, listo para la limpieza de otoño",
 
     # about
     "About": "Nosotros",

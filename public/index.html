@@ -123,8 +123,8 @@ figure img{transition:scale .6s}figure:hover img{scale:1.04}
 .compare figure{aspect-ratio:4/3}
 figcaption{position:absolute;left:1rem;top:1rem;padding:.3rem .9rem;border-radius:999px;background:#000b;backdrop-filter:blur(8px);font-weight:800;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
 figcaption.after{background:var(--lime);color:#081004}
-.gallery{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:1rem}
-.gallery .tall{grid-row:span 2}.gallery .wide{grid-column:span 2;grid-row:span 2}
+.gallery{display:grid;gap:1rem}
+.gallery figure{aspect-ratio:4/3}
 
 .about{display:grid;gap:2.5rem;align-items:center}
 .about p{color:var(--muted)}.about p+p{margin-top:1rem}
@@ -212,8 +212,9 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2rem;color:var(--muted);f
   .areas{grid-template-columns:2fr 1fr}
   .prices{grid-template-columns:repeat(3,1fr);gap:1rem}
   .price{padding:1.4rem}
-  .gallery{grid-template-columns:repeat(4,1fr);grid-auto-rows:200px}
-  .gallery .wide{grid-column:span 1;grid-row:span 2}
+  /* 9:16 columns give the portrait and landscape photos the same height. */
+  .gallery{grid-template-columns:9fr 16fr}
+  .gallery figure:first-child{aspect-ratio:3/4}
   .dock{display:none}
 }
 @media (min-width:960px){
@@ -332,11 +333,13 @@ footer{border-top:1px solid var(--line);padding:3rem 0 2rem;color:var(--muted);f
       <figure class="reveal"><picture><source type="image/avif" srcset="/img/leaves-480.avif 480w, /img/leaves-800.avif 800w, /img/leaves-1200.avif 1200w" sizes="(min-width: 760px) 560px, 100vw"><source type="image/webp" srcset="/img/leaves-480.webp 480w, /img/leaves-800.webp 800w, /img/leaves-1200.webp 1200w" sizes="(min-width: 760px) 560px, 100vw"><img src="/img/leaves-1200.webp" alt="Lawn covered in yellow fall leaves before cleanup" width="1200" height="900" loading="lazy" decoding="async"></picture><figcaption>Before</figcaption></figure>
       <figure class="reveal"><picture><source type="image/avif" srcset="/img/clean-480.avif 480w, /img/clean-800.avif 800w, /img/clean-1200.avif 1200w" sizes="(min-width: 760px) 560px, 100vw"><source type="image/webp" srcset="/img/clean-480.webp 480w, /img/clean-800.webp 800w, /img/clean-1200.webp 1200w" sizes="(min-width: 760px) 560px, 100vw"><img src="/img/clean-1200.webp" alt="The same lot with the leaves cleared and the grass cut" width="1200" height="900" loading="lazy" decoding="async"></picture><figcaption class="after">After</figcaption></figure>
     </div>
+    <div class="compare">
+      <figure class="reveal"><picture><source type="image/avif" srcset="/img/leaves-house-480.avif 480w, /img/leaves-house-800.avif 800w, /img/leaves-house-1200.avif 1200w" sizes="(min-width: 760px) 560px, 100vw"><source type="image/webp" srcset="/img/leaves-house-480.webp 480w, /img/leaves-house-800.webp 800w, /img/leaves-house-1200.webp 1200w" sizes="(min-width: 760px) 560px, 100vw"><img src="/img/leaves-house-1200.webp" alt="Backyard beside a brick house with oak leaves across the lawn" width="1200" height="900" loading="lazy" decoding="async"></picture><figcaption>Before</figcaption></figure>
+      <figure class="reveal"><picture><source type="image/avif" srcset="/img/clean-house-480.avif 480w, /img/clean-house-800.avif 800w, /img/clean-house-1200.avif 1200w" sizes="(min-width: 760px) 560px, 100vw"><source type="image/webp" srcset="/img/clean-house-480.webp 480w, /img/clean-house-800.webp 800w, /img/clean-house-1200.webp 1200w" sizes="(min-width: 760px) 560px, 100vw"><img src="/img/clean-house-1200.webp" alt="The same backyard with the oak leaves cleared away" width="1200" height="900" loading="lazy" decoding="async"></picture><figcaption class="after">After</figcaption></figure>
+    </div>
     <div class="gallery">
-      <figure class="reveal tall"><picture><source type="image/avif" srcset="/img/tree-480.avif 480w, /img/tree-800.avif 800w" sizes="(min-width: 760px) 380px, 50vw"><source type="image/webp" srcset="/img/tree-480.webp 480w, /img/tree-800.webp 800w" sizes="(min-width: 760px) 380px, 50vw"><img src="/img/tree-800.webp" alt="Trimmed lawn beneath a large shade tree" width="800" height="1067" loading="lazy" decoding="async"></picture></figure>
-      <figure class="reveal"><picture><source type="image/avif" srcset="/img/front-480.avif 480w, /img/front-800.avif 800w, /img/front-1200.avif 1200w" sizes="(min-width: 760px) 380px, 50vw"><source type="image/webp" srcset="/img/front-480.webp 480w, /img/front-800.webp 800w, /img/front-1200.webp 1200w" sizes="(min-width: 760px) 380px, 50vw"><img src="/img/front-1200.webp" alt="Wide mowed lot facing a neighborhood street" width="1200" height="900" loading="lazy" decoding="async"></picture></figure>
-      <figure class="reveal"><picture><source type="image/avif" srcset="/img/yard-480.avif 480w, /img/yard-800.avif 800w, /img/yard-1200.avif 1200w" sizes="(min-width: 760px) 380px, 50vw"><source type="image/webp" srcset="/img/yard-480.webp 480w, /img/yard-800.webp 800w, /img/yard-1200.webp 1200w" sizes="(min-width: 760px) 380px, 50vw"><img src="/img/yard-1200.webp" alt="Mowed side yard with a red maple in the distance" width="1200" height="900" loading="lazy" decoding="async"></picture></figure>
-      <figure class="reveal wide"><picture><source type="image/avif" srcset="/img/covered-480.avif 480w, /img/covered-800.avif 800w, /img/covered-1200.avif 1200w" sizes="(min-width: 760px) 760px, 100vw"><source type="image/webp" srcset="/img/covered-480.webp 480w, /img/covered-800.webp 800w, /img/covered-1200.webp 1200w" sizes="(min-width: 760px) 760px, 100vw"><img src="/img/covered-1200.webp" alt="Large yard blanketed in leaves and ready for a fall cleanup" width="1200" height="900" loading="lazy" decoding="async"></picture></figure>
+      <figure class="reveal"><picture><source type="image/avif" srcset="/img/tree-480.avif 480w, /img/tree-800.avif 800w" sizes="(min-width: 760px) 410px, 100vw"><source type="image/webp" srcset="/img/tree-480.webp 480w, /img/tree-800.webp 800w" sizes="(min-width: 760px) 410px, 100vw"><img src="/img/tree-800.webp" alt="Trimmed lawn beneath a large shade tree" width="800" height="1067" loading="lazy" decoding="async"></picture></figure>
+      <figure class="reveal"><picture><source type="image/avif" srcset="/img/blowers-480.avif 480w, /img/blowers-800.avif 800w, /img/blowers-1200.avif 1200w" sizes="(min-width: 760px) 720px, 100vw"><source type="image/webp" srcset="/img/blowers-480.webp 480w, /img/blowers-800.webp 800w, /img/blowers-1200.webp 1200w" sizes="(min-width: 760px) 720px, 100vw"><img src="/img/blowers-1200.webp" alt="Two backpack leaf blowers and a gas can on a leaf-covered lawn" width="1200" height="900" loading="lazy" decoding="async"></picture></figure>
     </div>
   </div>
 </section>
