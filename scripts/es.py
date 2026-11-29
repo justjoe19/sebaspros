@@ -110,8 +110,8 @@ ES = {
 
     "Sebastian holding a backpack leaf blower in a yard covered with fall leaves":
         "Sebastian con una sopladora de mochila en un patio cubierto de hojas de otoño",
-    "Sebastian's friend smiling with a backpack leaf blower during a leaf cleanup":
-        "Un amigo de Sebastian sonriendo con una sopladora de mochila durante una limpieza de hojas",
+    "Alexander smiling with a backpack leaf blower during a leaf cleanup":
+        "Alexander sonriendo con una sopladora de mochila durante una limpieza de hojas",
     "Sebastian, founder": "Sebastian, fundador",
 
     # areas

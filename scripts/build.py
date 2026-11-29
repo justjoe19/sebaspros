@@ -299,7 +299,7 @@ def render(lang):
   </div>
   <div class="wrap team">
     <figure class="reveal">{picture("team-sebastian", t("Sebastian holding a backpack leaf blower in a yard covered with fall leaves"), [480, 800, 1100], "(min-width: 760px) 460px, 50vw", 1100, 1467)}<figcaption>{t("Sebastian, founder")}</figcaption></figure>
-    <figure class="reveal">{picture("team-friend", t("Sebastian's friend smiling with a backpack leaf blower during a leaf cleanup"), [480, 800, 1100], "(min-width: 760px) 460px, 50vw", 1100, 1467)}</figure>
+    <figure class="reveal">{picture("team-friend", t("Alexander smiling with a backpack leaf blower during a leaf cleanup"), [480, 800, 1100], "(min-width: 760px) 460px, 50vw", 1100, 1467)}<figcaption>Alexander</figcaption></figure>
   </div>
 </section>
 
